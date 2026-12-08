@@ -1,12 +1,37 @@
 {
   "account": "FL0WG0D",
   "user_id": "1022369459468726277",
-  "updated_at": "2026-12-05T02:25:59+00:00",
-  "last_id": "2128935438043996168",
-  "new_this_run": 0,
+  "updated_at": "2026-12-08T01:04:07+00:00",
+  "last_id": "2129970133049225285",
+  "new_this_run": 3,
   "post_count": 200,
   "image_retention_posts": 60,
   "posts": [
+    {
+      "id": "2129970133049225285",
+      "created_at": "2026-12-07T16:03:47.000Z",
+      "text": "Somebody just bought $37.8 million worth of $IBIT puts for January…\n\nIs it over for $BTC? https://t.co/SwjtXAZY5B",
+      "url": "https://x.com/FL0WG0D/status/2129970133049225285",
+      "images": [
+        "images/2129970133049225285-0.jpg"
+      ]
+    },
+    {
+      "id": "2129947725646962792",
+      "created_at": "2026-12-07T14:34:44.000Z",
+      "text": "$2.2 million into these $MSTR puts https://t.co/Tp5YcRzKfI",
+      "url": "https://x.com/FL0WG0D/status/2129947725646962792",
+      "images": [
+        "images/2129947725646962792-0.jpg"
+      ]
+    },
+    {
+      "id": "2129080258372550908",
+      "created_at": "2026-12-05T05:07:44.000Z",
+      "text": "This $422,000 $MSTR put position that @ShaneStoffer opened on October 30th would’ve been worth over $4.5 million today…\n\n•  450 × Dec 4 $100 puts (expired): $35.60 intrinsic → $1,602,000\n\n•  450 × Dec 18 $90 puts: $26.15 mark → $1,176,750\n\n•  150 × Jan 15 $100 puts: $36.85 https://t.co/69IDFtcIKT",
+      "url": "https://x.com/FL0WG0D/status/2129080258372550908",
+      "images": []
+    },
     {
       "id": "2128935438043996168",
       "created_at": "2026-12-04T19:32:16.000Z",
@@ -525,9 +550,7 @@
       "created_at": "2026-11-23T14:01:37.000Z",
       "text": "Jensen is back 😱 $NVDA https://t.co/5oUX1kf1KS",
       "url": "https://x.com/FL0WG0D/status/2124865959353594347",
-      "images": [
-        "images/2124865959353594347-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2124127484555690379",
@@ -541,9 +564,7 @@
       "created_at": "2026-11-21T13:06:08.000Z",
       "text": "This guy bought $2.1M of $SPY 630 puts Friday morning and is ready for Black Monday. Already up 220% and still wants more blood. https://t.co/Fuc3JloAB0",
       "url": "https://x.com/FL0WG0D/status/2124127219647995988",
-      "images": [
-        "images/2124127219647995988-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2123994170906038307",
@@ -1502,27 +1523,6 @@
       "created_at": "2026-10-28T19:50:58.000Z",
       "text": "Oh my $MU https://t.co/hEEo3zbPPo https://t.co/CziJH3moCQ",
       "url": "https://x.com/FL0WG0D/status/2115531792212283546",
-      "images": []
-    },
-    {
-      "id": "2115528912306426004",
-      "created_at": "2026-10-28T19:39:31.000Z",
-      "text": "Earnings in AM tomorrow",
-      "url": "https://x.com/FL0WG0D/status/2115528912306426004",
-      "images": []
-    },
-    {
-      "id": "2115528743775297858",
-      "created_at": "2026-10-28T19:38:51.000Z",
-      "text": "$554K into these $XRX calls https://t.co/48YahkABJY",
-      "url": "https://x.com/FL0WG0D/status/2115528743775297858",
-      "images": []
-    },
-    {
-      "id": "2115514975297098031",
-      "created_at": "2026-10-28T18:44:09.000Z",
-      "text": "$1.9 million into these $GOOG calls. $GOOG reports earnings today 😬 https://t.co/JiyZZ9DKsi",
-      "url": "https://x.com/FL0WG0D/status/2115514975297098031",
       "images": []
     }
   ]
