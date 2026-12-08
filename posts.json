@@ -1,12 +1,30 @@
 {
   "account": "FL0WG0D",
   "user_id": "1022369459468726277",
-  "updated_at": "2026-12-08T01:04:07+00:00",
-  "last_id": "2129970133049225285",
-  "new_this_run": 3,
+  "updated_at": "2026-12-08T22:55:23+00:00",
+  "last_id": "2130377231327473884",
+  "new_this_run": 2,
   "post_count": 200,
   "image_retention_posts": 60,
   "posts": [
+    {
+      "id": "2130377231327473884",
+      "created_at": "2026-12-08T19:01:27.000Z",
+      "text": "$330K into these $CIFR calls https://t.co/WWb8oUZQkB",
+      "url": "https://x.com/FL0WG0D/status/2130377231327473884",
+      "images": [
+        "images/2130377231327473884-0.jpg"
+      ]
+    },
+    {
+      "id": "2130364286564442192",
+      "created_at": "2026-12-08T18:10:00.000Z",
+      "text": "$12 million into these $SNDK calls https://t.co/EpTNZkYE16",
+      "url": "https://x.com/FL0WG0D/status/2130364286564442192",
+      "images": [
+        "images/2130364286564442192-0.jpg"
+      ]
+    },
     {
       "id": "2129970133049225285",
       "created_at": "2026-12-07T16:03:47.000Z",
@@ -531,19 +549,14 @@
       "created_at": "2026-11-23T14:46:16.000Z",
       "text": "$1.5 million into these $NVDA calls https://t.co/7hkcGZbcnX",
       "url": "https://x.com/FL0WG0D/status/2124877196921634865",
-      "images": [
-        "images/2124877196921634865-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2124869020289827212",
       "created_at": "2026-11-23T14:13:47.000Z",
       "text": "Trump last night: \"Bring Jensen back\n $NVDA this morning: Jensen's back\n\nWHAT 🤯 https://t.co/dq1OEOZn0f",
       "url": "https://x.com/FL0WG0D/status/2124869020289827212",
-      "images": [
-        "images/2124869020289827212-0.jpg",
-        "images/2124869020289827212-1.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2124865959353594347",
@@ -1509,20 +1522,6 @@
       "created_at": "2026-10-28T20:10:55.000Z",
       "text": "$GOOG https://t.co/KKO0oXSINX https://t.co/29wNvCjP4f",
       "url": "https://x.com/FL0WG0D/status/2115536812773110173",
-      "images": []
-    },
-    {
-      "id": "2115532627449110724",
-      "created_at": "2026-10-28T19:54:17.000Z",
-      "text": "These moved quick 🤔 $XRX https://t.co/oKJP6IFjmt https://t.co/SpPZwuRZ08",
-      "url": "https://x.com/FL0WG0D/status/2115532627449110724",
-      "images": []
-    },
-    {
-      "id": "2115531792212283546",
-      "created_at": "2026-10-28T19:50:58.000Z",
-      "text": "Oh my $MU https://t.co/hEEo3zbPPo https://t.co/CziJH3moCQ",
-      "url": "https://x.com/FL0WG0D/status/2115531792212283546",
       "images": []
     }
   ]
