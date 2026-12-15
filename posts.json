@@ -1,12 +1,40 @@
 {
   "account": "FL0WG0D",
   "user_id": "1022369459468726277",
-  "updated_at": "2026-12-12T04:56:49+00:00",
-  "last_id": "2131412354961174629",
-  "new_this_run": 2,
+  "updated_at": "2026-12-15T09:18:32+00:00",
+  "last_id": "2132528590117863748",
+  "new_this_run": 3,
   "post_count": 200,
   "image_retention_posts": 60,
   "posts": [
+    {
+      "id": "2132528590117863748",
+      "created_at": "2026-12-14T17:30:11.000Z",
+      "text": "Bears loaded up this morning. Bears got paid $SPY $QQQ https://t.co/zw3UsE4mdD",
+      "url": "https://x.com/FL0WG0D/status/2132528590117863748",
+      "images": [
+        "images/2132528590117863748-0.jpg",
+        "images/2132528590117863748-1.jpg"
+      ]
+    },
+    {
+      "id": "2132514738013663687",
+      "created_at": "2026-12-14T16:35:08.000Z",
+      "text": "$2.7 million into these $CRM puts https://t.co/0QEKF40jtO",
+      "url": "https://x.com/FL0WG0D/status/2132514738013663687",
+      "images": [
+        "images/2132514738013663687-0.jpg"
+      ]
+    },
+    {
+      "id": "2132484152717086814",
+      "created_at": "2026-12-14T14:33:36.000Z",
+      "text": "$3.2 million into these $MU calls https://t.co/pDT5sggmyT",
+      "url": "https://x.com/FL0WG0D/status/2132484152717086814",
+      "images": [
+        "images/2132484152717086814-0.jpg"
+      ]
+    },
     {
       "id": "2131412354961174629",
       "created_at": "2026-12-11T15:34:39.000Z",
@@ -520,27 +548,21 @@
       "created_at": "2026-11-25T14:37:45.000Z",
       "text": "Will you be buying $ANT at $10 a share? https://t.co/k8oafrmWMm https://t.co/ZeUI92M2k6",
       "url": "https://x.com/FL0WG0D/status/2125599829266985150",
-      "images": [
-        "images/2125599829266985150-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2125372670648951183",
       "created_at": "2026-11-24T23:35:06.000Z",
       "text": "Somebody bought $680K worth of $ANT $10 puts today. AI trade needs a miracle https://t.co/lIEChaIW0p",
       "url": "https://x.com/FL0WG0D/status/2125372670648951183",
-      "images": [
-        "images/2125372670648951183-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2124971647635460470",
       "created_at": "2026-11-23T21:01:35.000Z",
       "text": "$NIO bull https://t.co/cPq6rXC5Ts",
       "url": "https://x.com/FL0WG0D/status/2124971647635460470",
-      "images": [
-        "images/2124971647635460470-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2124968480873107844",
@@ -1499,27 +1521,6 @@
       "created_at": "2026-11-02T14:31:24.000Z",
       "text": "$2.8 million into these $TSLA calls https://t.co/UKynhNpEIb",
       "url": "https://x.com/FL0WG0D/status/2117263310936568315",
-      "images": []
-    },
-    {
-      "id": "2116251873049288787",
-      "created_at": "2026-10-30T19:32:19.000Z",
-      "text": "No signs of selling for this $32.1 million $QQQ bear. Contracts were up over 100%.\n\nAre they holding for Black Monday? https://t.co/ytQ8ipzN0Y https://t.co/QhWsUFaprQ",
-      "url": "https://x.com/FL0WG0D/status/2116251873049288787",
-      "images": []
-    },
-    {
-      "id": "2116211106146652486",
-      "created_at": "2026-10-30T16:50:19.000Z",
-      "text": "It’s been a while since we’ve seen a selloff this large on $QQQ. If only someone warned us… https://t.co/Zh67vugBVS https://t.co/QhWsUFaprQ",
-      "url": "https://x.com/FL0WG0D/status/2116211106146652486",
-      "images": []
-    },
-    {
-      "id": "2116175358458528235",
-      "created_at": "2026-10-30T14:28:16.000Z",
-      "text": "Togi loading up on $MSTR puts https://t.co/ihfrNDX2ZH https://t.co/Px0loErNEv",
-      "url": "https://x.com/FL0WG0D/status/2116175358458528235",
       "images": []
     }
   ]
