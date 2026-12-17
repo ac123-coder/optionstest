@@ -1,12 +1,39 @@
 {
   "account": "FL0WG0D",
   "user_id": "1022369459468726277",
-  "updated_at": "2026-12-17T01:36:30+00:00",
-  "last_id": "2133296833187201426",
-  "new_this_run": 0,
+  "updated_at": "2026-12-17T17:30:25+00:00",
+  "last_id": "2133590946457563339",
+  "new_this_run": 3,
   "post_count": 200,
   "image_retention_posts": 60,
   "posts": [
+    {
+      "id": "2133590946457563339",
+      "created_at": "2026-12-17T15:51:36.000Z",
+      "text": "$37.3 million into these $MSFT calls https://t.co/nnibSGKr6W",
+      "url": "https://x.com/FL0WG0D/status/2133590946457563339",
+      "images": [
+        "images/2133590946457563339-0.jpg"
+      ]
+    },
+    {
+      "id": "2133581685857890507",
+      "created_at": "2026-12-17T15:14:48.000Z",
+      "text": "$225K into these $ENPH calls https://t.co/u5flUSDfrp",
+      "url": "https://x.com/FL0WG0D/status/2133581685857890507",
+      "images": [
+        "images/2133581685857890507-0.jpg"
+      ]
+    },
+    {
+      "id": "2133574892687945857",
+      "created_at": "2026-12-17T14:47:48.000Z",
+      "text": "$690K into these $PLAY calls https://t.co/7bmp6HYGob",
+      "url": "https://x.com/FL0WG0D/status/2133574892687945857",
+      "images": [
+        "images/2133574892687945857-0.jpg"
+      ]
+    },
     {
       "id": "2133296833187201426",
       "created_at": "2026-12-16T20:22:54.000Z",
@@ -521,28 +548,21 @@
       "created_at": "2026-12-01T16:12:13.000Z",
       "text": "Somebody just loaded up $14.5 million worth of $QQQ calls for end of December https://t.co/mZvT4sn2cK",
       "url": "https://x.com/FL0WG0D/status/2127797929033244673",
-      "images": [
-        "images/2127797929033244673-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2127797166634922339",
       "created_at": "2026-12-01T16:09:11.000Z",
       "text": "Woah $1.4 million into these $700 calls on $TSLA. https://t.co/VdXhts4MwV",
       "url": "https://x.com/FL0WG0D/status/2127797166634922339",
-      "images": [
-        "images/2127797166634922339-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2127795636636660028",
       "created_at": "2026-12-01T16:03:06.000Z",
       "text": "$CBRS 😬😬 https://t.co/kDjE4YZSvt https://t.co/smdL1ynmCZ",
       "url": "https://x.com/FL0WG0D/status/2127795636636660028",
-      "images": [
-        "images/2127795636636660028-0.jpg",
-        "images/2127795636636660028-1.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2127793810696487119",
@@ -1501,27 +1521,6 @@
       "created_at": "2026-11-02T20:39:57.000Z",
       "text": "$WMT - 289K Call buyer https://t.co/NriXCCb7GD",
       "url": "https://x.com/FL0WG0D/status/2117356059685957650",
-      "images": []
-    },
-    {
-      "id": "2117349377249354020",
-      "created_at": "2026-11-02T20:13:24.000Z",
-      "text": "Full trade posted for my X subs https://t.co/qufKfVJeCC",
-      "url": "https://x.com/FL0WG0D/status/2117349377249354020",
-      "images": []
-    },
-    {
-      "id": "2117349265588593077",
-      "created_at": "2026-11-02T20:12:58.000Z",
-      "text": "$33.4 million into these $SPY puts https://t.co/8ZqHQb2VEQ",
-      "url": "https://x.com/FL0WG0D/status/2117349265588593077",
-      "images": []
-    },
-    {
-      "id": "2117344134176362764",
-      "created_at": "2026-11-02T19:52:34.000Z",
-      "text": "$734K into these $JBLU calls https://t.co/LHUvbafVPU",
-      "url": "https://x.com/FL0WG0D/status/2117344134176362764",
       "images": []
     }
   ]
