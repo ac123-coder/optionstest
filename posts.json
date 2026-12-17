@@ -1,12 +1,30 @@
 {
   "account": "FL0WG0D",
   "user_id": "1022369459468726277",
-  "updated_at": "2026-12-17T17:30:25+00:00",
-  "last_id": "2133590946457563339",
-  "new_this_run": 3,
+  "updated_at": "2026-12-17T21:27:27+00:00",
+  "last_id": "2133653980874223784",
+  "new_this_run": 2,
   "post_count": 200,
   "image_retention_posts": 60,
   "posts": [
+    {
+      "id": "2133653980874223784",
+      "created_at": "2026-12-17T20:02:05.000Z",
+      "text": "$337K into these $NXE calls https://t.co/b8GaEEkgHA",
+      "url": "https://x.com/FL0WG0D/status/2133653980874223784",
+      "images": [
+        "images/2133653980874223784-0.jpg"
+      ]
+    },
+    {
+      "id": "2133644747239469365",
+      "created_at": "2026-12-17T19:25:23.000Z",
+      "text": "$650K into these $ALKS calls https://t.co/KwbhPTdyfg",
+      "url": "https://x.com/FL0WG0D/status/2133644747239469365",
+      "images": [
+        "images/2133644747239469365-0.jpg"
+      ]
+    },
     {
       "id": "2133590946457563339",
       "created_at": "2026-12-17T15:51:36.000Z",
@@ -530,18 +548,14 @@
       "created_at": "2026-12-01T18:12:07.000Z",
       "text": "Somebody is loading up $25 million worth of $SNDK calls. Leopold? 👀 https://t.co/1bft3Kfys0",
       "url": "https://x.com/FL0WG0D/status/2127828104710402051",
-      "images": [
-        "images/2127828104710402051-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2127826002894360728",
       "created_at": "2026-12-01T18:03:46.000Z",
       "text": "$1.1 million into these $ALGM calls https://t.co/Bz1CSlAqGt",
       "url": "https://x.com/FL0WG0D/status/2127826002894360728",
-      "images": [
-        "images/2127826002894360728-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2127797929033244673",
@@ -1507,20 +1521,6 @@
       "created_at": "2026-11-03T15:18:44.000Z",
       "text": "$3.2 million into these $MSTR calls https://t.co/kxzz1emK6s",
       "url": "https://x.com/FL0WG0D/status/2117637610348962076",
-      "images": []
-    },
-    {
-      "id": "2117635632478736842",
-      "created_at": "2026-11-03T15:10:53.000Z",
-      "text": "$4.6 million into these $EWZ calls https://t.co/vgpOb3UppC",
-      "url": "https://x.com/FL0WG0D/status/2117635632478736842",
-      "images": []
-    },
-    {
-      "id": "2117356059685957650",
-      "created_at": "2026-11-02T20:39:57.000Z",
-      "text": "$WMT - 289K Call buyer https://t.co/NriXCCb7GD",
-      "url": "https://x.com/FL0WG0D/status/2117356059685957650",
       "images": []
     }
   ]
