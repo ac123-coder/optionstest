@@ -1,12 +1,19 @@
 {
   "account": "FL0WG0D",
   "user_id": "1022369459468726277",
-  "updated_at": "2026-12-22T02:23:52+00:00",
-  "last_id": "2135104126933492215",
-  "new_this_run": 0,
+  "updated_at": "2026-12-22T18:37:11+00:00",
+  "last_id": "2135394576168874054",
+  "new_this_run": 1,
   "post_count": 200,
   "image_retention_posts": 60,
   "posts": [
+    {
+      "id": "2135394576168874054",
+      "created_at": "2026-12-22T15:18:35.000Z",
+      "text": "$206K into these $NB calls https://t.co/AASRecoKv3",
+      "url": "https://x.com/FL0WG0D/status/2135394576168874054",
+      "images": []
+    },
     {
       "id": "2135104126933492215",
       "created_at": "2026-12-21T20:04:26.000Z",
@@ -541,9 +548,7 @@
       "created_at": "2026-12-04T17:19:46.000Z",
       "text": "$660K into these $IONQ calls https://t.co/0XGhqnIZoU",
       "url": "https://x.com/FL0WG0D/status/2128902090374226381",
-      "images": [
-        "images/2128902090374226381-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2128889324322054544",
@@ -1516,13 +1521,6 @@
       "created_at": "2026-11-04T16:58:06.000Z",
       "text": "$HBM - $519K Call buyer https://t.co/oe9dTUKQQu",
       "url": "https://x.com/FL0WG0D/status/2118025004575027270",
-      "images": []
-    },
-    {
-      "id": "2118005712400130447",
-      "created_at": "2026-11-04T15:41:27.000Z",
-      "text": "$2.1 million into these $GLD calls https://t.co/kNEZ9xxkIy",
-      "url": "https://x.com/FL0WG0D/status/2118005712400130447",
       "images": []
     }
   ]
