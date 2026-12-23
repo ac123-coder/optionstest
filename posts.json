@@ -1,12 +1,39 @@
 {
   "account": "FL0WG0D",
   "user_id": "1022369459468726277",
-  "updated_at": "2026-12-22T23:31:29+00:00",
-  "last_id": "2135476055083253802",
-  "new_this_run": 1,
+  "updated_at": "2026-12-23T18:32:02+00:00",
+  "last_id": "2135770953212997758",
+  "new_this_run": 3,
   "post_count": 200,
   "image_retention_posts": 60,
   "posts": [
+    {
+      "id": "2135770953212997758",
+      "created_at": "2026-12-23T16:14:10.000Z",
+      "text": "$180K into these $CRML calls https://t.co/wUc5r2CJD4",
+      "url": "https://x.com/FL0WG0D/status/2135770953212997758",
+      "images": [
+        "images/2135770953212997758-0.jpg"
+      ]
+    },
+    {
+      "id": "2135753600492285982",
+      "created_at": "2026-12-23T15:05:13.000Z",
+      "text": "$7.4 million into these $ANT calls https://t.co/jGXfuJgKov",
+      "url": "https://x.com/FL0WG0D/status/2135753600492285982",
+      "images": [
+        "images/2135753600492285982-0.jpg"
+      ]
+    },
+    {
+      "id": "2135753227601637739",
+      "created_at": "2026-12-23T15:03:44.000Z",
+      "text": "Oh my $ANT https://t.co/yNALdaL0uF",
+      "url": "https://x.com/FL0WG0D/status/2135753227601637739",
+      "images": [
+        "images/2135753227601637739-0.png"
+      ]
+    },
     {
       "id": "2135476055083253802",
       "created_at": "2026-12-22T20:42:21.000Z",
@@ -521,27 +548,21 @@
       "created_at": "2026-12-04T19:15:22.000Z",
       "text": "$959K into these $GOOG calls https://t.co/2h5mf6lpEm",
       "url": "https://x.com/FL0WG0D/status/2128931184424235413",
-      "images": [
-        "images/2128931184424235413-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2128928204962627702",
       "created_at": "2026-12-04T19:03:32.000Z",
       "text": "Oh my $BTC going to zero https://t.co/Fx74ShEBAq https://t.co/CtrVEAiDkG",
       "url": "https://x.com/FL0WG0D/status/2128928204962627702",
-      "images": [
-        "images/2128928204962627702-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2128919421133504536",
       "created_at": "2026-12-04T18:28:38.000Z",
       "text": "$639K into these $GMAB calls https://t.co/PVmORgeJt5",
       "url": "https://x.com/FL0WG0D/status/2128919421133504536",
-      "images": [
-        "images/2128919421133504536-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2128910576843956374",
@@ -1500,27 +1521,6 @@
       "created_at": "2026-11-04T21:58:19.000Z",
       "text": "Yesterday I posted this $MSFT flow for my X subscribers, someone bought 1,390 $MSFT 522.5 calls expiring today at $2.86, about $398K total\n\nThis morning those calls hit a high of $36.13\n\nAt the peak that position was worth around $5M\n\n$398K → $5M overnight\n +1,163% https://t.co/LAyv8iiNCX",
       "url": "https://x.com/FL0WG0D/status/2118100555944116598",
-      "images": []
-    },
-    {
-      "id": "2118061577882726638",
-      "created_at": "2026-11-04T19:23:26.000Z",
-      "text": "$934K into these $AAPL calls https://t.co/eKreXMvWCz",
-      "url": "https://x.com/FL0WG0D/status/2118061577882726638",
-      "images": []
-    },
-    {
-      "id": "2118037075627012455",
-      "created_at": "2026-11-04T17:46:04.000Z",
-      "text": "$2.4 million into these $TSLA calls https://t.co/UBbwzeZOjh",
-      "url": "https://x.com/FL0WG0D/status/2118037075627012455",
-      "images": []
-    },
-    {
-      "id": "2118035527576555763",
-      "created_at": "2026-11-04T17:39:55.000Z",
-      "text": "$680K into these $GLXY calls https://t.co/SGSDrd25fJ",
-      "url": "https://x.com/FL0WG0D/status/2118035527576555763",
       "images": []
     }
   ]
