@@ -1,12 +1,30 @@
 {
   "account": "FL0WG0D",
   "user_id": "1022369459468726277",
-  "updated_at": "2026-12-23T18:32:02+00:00",
-  "last_id": "2135770953212997758",
-  "new_this_run": 3,
+  "updated_at": "2026-12-23T23:26:48+00:00",
+  "last_id": "2135830510614315347",
+  "new_this_run": 2,
   "post_count": 200,
   "image_retention_posts": 60,
   "posts": [
+    {
+      "id": "2135830510614315347",
+      "created_at": "2026-12-23T20:10:50.000Z",
+      "text": "$439K into these $GAP calls https://t.co/LEZNsN1iJM",
+      "url": "https://x.com/FL0WG0D/status/2135830510614315347",
+      "images": [
+        "images/2135830510614315347-0.jpg"
+      ]
+    },
+    {
+      "id": "2135808187655749819",
+      "created_at": "2026-12-23T18:42:07.000Z",
+      "text": "$720K into these $NVDA calls https://t.co/3IUms67Ui8",
+      "url": "https://x.com/FL0WG0D/status/2135808187655749819",
+      "images": [
+        "images/2135808187655749819-0.jpg"
+      ]
+    },
     {
       "id": "2135770953212997758",
       "created_at": "2026-12-23T16:14:10.000Z",
@@ -539,9 +557,7 @@
       "created_at": "2026-12-04T19:32:16.000Z",
       "text": "$2.5 million into these $PLTR calls https://t.co/ImdUgBHeJN",
       "url": "https://x.com/FL0WG0D/status/2128935438043996168",
-      "images": [
-        "images/2128935438043996168-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2128931184424235413",
@@ -1507,20 +1523,6 @@
       "created_at": "2026-11-05T15:13:51.000Z",
       "text": "Holy sh*t this $50 mill+ $SPY bear that I posted for my X subs on Monday is now in profit after being down over 60% last 2 days\n\nBeen tracking this massive position all week https://t.co/R4KcmtXJlJ",
       "url": "https://x.com/FL0WG0D/status/2118361155919823030",
-      "images": []
-    },
-    {
-      "id": "2118100620699996360",
-      "created_at": "2026-11-04T21:58:35.000Z",
-      "text": "https://t.co/qufKfVJMsa",
-      "url": "https://x.com/FL0WG0D/status/2118100620699996360",
-      "images": []
-    },
-    {
-      "id": "2118100555944116598",
-      "created_at": "2026-11-04T21:58:19.000Z",
-      "text": "Yesterday I posted this $MSFT flow for my X subscribers, someone bought 1,390 $MSFT 522.5 calls expiring today at $2.86, about $398K total\n\nThis morning those calls hit a high of $36.13\n\nAt the peak that position was worth around $5M\n\n$398K → $5M overnight\n +1,163% https://t.co/LAyv8iiNCX",
-      "url": "https://x.com/FL0WG0D/status/2118100555944116598",
       "images": []
     }
   ]
