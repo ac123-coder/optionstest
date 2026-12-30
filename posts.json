@@ -1,12 +1,21 @@
 {
   "account": "FL0WG0D",
   "user_id": "1022369459468726277",
-  "updated_at": "2026-12-29T19:30:08+00:00",
-  "last_id": "2137991248388743289",
-  "new_this_run": 4,
+  "updated_at": "2026-12-30T00:56:05+00:00",
+  "last_id": "2138012630937923593",
+  "new_this_run": 1,
   "post_count": 200,
   "image_retention_posts": 60,
   "posts": [
+    {
+      "id": "2138012630937923593",
+      "created_at": "2026-12-29T20:41:48.000Z",
+      "text": "$885K into these $NVDL calls https://t.co/O2qk8y42b6",
+      "url": "https://x.com/FL0WG0D/status/2138012630937923593",
+      "images": [
+        "images/2138012630937923593-0.jpg"
+      ]
+    },
     {
       "id": "2137991248388743289",
       "created_at": "2026-12-29T19:16:50.000Z",
@@ -543,9 +552,7 @@
       "created_at": "2026-12-11T14:57:32.000Z",
       "text": "Survive… $SPY https://t.co/oSo4YLq3b8",
       "url": "https://x.com/FL0WG0D/status/2131403015009739240",
-      "images": [
-        "images/2131403015009739240-0.jpg"
-      ]
+      "images": []
     },
     {
       "id": "2131129070406488322",
@@ -1518,13 +1525,6 @@
       "created_at": "2026-11-06T21:01:30.000Z",
       "text": "Good news: They’re out of the $50 million worth of $SPY puts for about a 100% gain.\n\nBad news: The new position is insane 🙃 https://t.co/y3yMyKfPiP https://t.co/Wu401H2hhg",
       "url": "https://x.com/FL0WG0D/status/2118811032625848392",
-      "images": []
-    },
-    {
-      "id": "2118733246733168966",
-      "created_at": "2026-11-06T15:52:24.000Z",
-      "text": "$1 million into these $IGV calls https://t.co/82GmlVEIOP",
-      "url": "https://x.com/FL0WG0D/status/2118733246733168966",
       "images": []
     }
   ]
